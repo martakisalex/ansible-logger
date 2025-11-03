@@ -1,0 +1,52 @@
+# --- Ansible ---
+*.retry
+*.log
+*.tmp
+*.bak
+*.swp
+*.swo
+*.pyc
+__pycache__/
+.ansible/
+.ansible_cache/
+.cache/
+.env
+venv/
+.venv/
+*.tar.gz
+*.zip
+
+# --- Project-specific ---
+logs/
+!logs/reports/.gitkeep        # Keep reports folder structure
+index.json
+*.json~
+*.md~
+*.txt~
+
+# --- System files ---
+.DS_Store
+Thumbs.db
+Icon?
+ehthumbs.db
+
+# --- IDEs / Editors ---
+.vscode/
+.idea/
+*.iml
+
+# --- OS / Misc ---
+*.out
+*.pid
+*.lock
+*.orig
+*~
+
+# --- Docker / Containers (if used later) ---
+docker-compose.override.yml
+.env.docker
+
+# --- Temporary files ---
+tmp/
+temp/
+*.tmp
